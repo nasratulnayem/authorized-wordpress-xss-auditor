@@ -278,10 +278,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
-def merge_loadpayloads_defaults(overrides=None) -> dict:
-    """Combine caller options with default build_url settings."""
-    base = {"enabled": True, "source": "run.py", "target": "load_payloads"}
-    if isinstance(overrides, dict):
-        base.update({k: v for k, v in overrides.items() if v is not None})
-    return base
