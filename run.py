@@ -278,10 +278,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
-def normalize_loadpayloads_input(raw_value, fallback=""):
-    """Strip surrounding whitespace from load_payloads input or return fallback."""
-    if raw_value is None:
-        return fallback
-    cleaned = str(raw_value).strip()
-    return cleaned if cleaned else fallback
