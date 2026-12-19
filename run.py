@@ -278,13 +278,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
-def deduplicate_loadpayloads_items(seq) -> list:
-    """Preserve order while removing duplicate load_payloads entries."""
-    seen = set()
-    out = []
-    for item in (seq or []):
-        if item not in seen:
-            seen.add(item)
-            out.append(item)
-    return out
